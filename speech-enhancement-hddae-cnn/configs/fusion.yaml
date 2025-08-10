@@ -1,0 +1,8 @@
+training:
+  batch_size: 8
+  epochs: 60
+  lr: 1e-4
+model:
+  freq_bins: 257
+  time_frames: 11
+  in_channels: 4  # number of HDDAE models + optional reverberant input
